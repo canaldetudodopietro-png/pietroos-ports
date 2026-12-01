@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "port-1796083852278",
+    "title": "Purble Place",
+    "version": "v1.1-mega",
+    "genre": "Puzzle",
+    "engineCategory": "Custom/Native",
+    "status": "Estável",
+    "coverUrl": "",
+    "releaseUrl": "",
+    "folderTag": "ports-pc",
+    "zipFileName": "Purble-Place.zip",
+    "zipRepoPath": "ports/ports-pc/Purble-Place.zip",
+    "zipGithubUrl": "https://github.com/canaldetudodopietro-png/pietroos-ports/blob/main/ports/ports-pc/Purble-Place.zip",
+    "zipDownloadUrl": "https://raw.githubusercontent.com/canaldetudodopietro-png/pietroos-ports/main/ports/ports-pc/Purble-Place.zip",
+    "pendingManualZipUpload": true,
+    "tags": [
+      "ports-pc",
+      "RK3326"
+    ],
+    "techNotes": "PORT FEITO PELO MEGA",
+    "installSteps": "1. baixe e joga na pasta ports e se divirta-se",
+    "publishedAt": "2026-12-01T00:10:52.277Z",
+    "updatedAt": "2026-12-01T00:10:52.277Z"
+  }
+]
